@@ -21,7 +21,7 @@
   },
   "packageManager": "pnpm@10.34.9",
   "devDependencies": {
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "husky": "9.1.7",
     "prettier": "3.10.1",
     "typescript": "5.9.3"
