@@ -12,7 +12,9 @@ jobs:
         config:
           - default.json
           - javascript.json
+          - javascript-k8s.json
           - python.json
+          - python-k8s.json
           - k8s.json
     runs-on: ubuntu-latest
     steps:

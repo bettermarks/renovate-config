@@ -138,12 +138,16 @@ and it configures the following:
 
 ##### Adds dependency dashboard
 
+See [`dependencyDashboard` config](https://docs.renovatebot.com/configuration-options/#dependencydashboard).
+
 ```json
 {
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "Dependencies Dashboard (Renovate Bot)",
-  "dependencyDashboardHeader": "points to the used shared config file documentation",
-  "dependencyDashboardOSVVulnerabilitySummary": "unresolved"
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "Dependencies Dashboard (Renovate Bot)",
+    "header": "points to the used shared config file documentation",
+    "osvVulnerabilitySummary": "unresolved"
+  }
 }
 ```
 
