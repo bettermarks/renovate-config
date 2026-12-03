@@ -67,7 +67,7 @@ To make sure config changes do not only fail when landing on the default branch,
 
 - By using [the init workflow](https://github.com/bettermarks/renovate-config/actions/workflows/init.yml),
   (even if you have already configured Renovate),
-  it will copy [the renovate-config-validator workflow](`.github/workflows/renovate-config-validator.yml`)
+  it will copy [the renovate-config-validator workflow](.github/workflows/renovate-config-validator.yml)
   into you repository so every config change will be validated.
 
 - Check out this repository and run the `validate.sh` script locally (requires nvm):
