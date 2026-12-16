@@ -32,6 +32,10 @@
       "matchDepNames": "python",
       "separateMinorPatch": true,
       "separateMultipleMinor": true
+    },
+    {
+      "groupName": "ruff",
+      "matchPackageNames": ["astral-sh/ruff-pre-commit", "ruff"]
     }
   ]
 }
