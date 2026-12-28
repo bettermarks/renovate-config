@@ -49,13 +49,6 @@
       "groupName": "Bettermarks browser support"
     },
     {
-      "matchSourceUrls": [
-        "https://github.com/bettermarks/prettier-config",
-        "https://github.com/bettermarks/js-formatter-configs"
-      ],
-      "groupName": "Bettermarks formatter configs"
-    },
-    {
       "matchSourceUrls": ["https://github.com/changesets/changesets"],
       "groupName": "Changesets"
     },
